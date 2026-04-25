@@ -70,7 +70,6 @@ def main() -> None:
 		"issue_type": "",
 		"user_tier": "",
 	})
-    print(vip_result)
     print("VIP result:", vip_result.get("user_tier"), vip_result.get("should_escalate"))
 
     standard_result = graph.invoke({
@@ -79,7 +78,7 @@ def main() -> None:
 		"issue_type": "",
 		"user_tier": "",
 	})
-   # print("Standard result:", standard_result.get("user_tier"), standard_result.get("should_escalate"))
+    print("Standard result:", standard_result.get("user_tier"), standard_result.get("should_escalate"))
 
 
 if __name__ == "__main__":
